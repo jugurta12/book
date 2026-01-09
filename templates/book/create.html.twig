@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Créer un livre{% endblock %}
+
+{% block body %}
+<h1>Créer un livre</h1>
+<form method="post">
+    <label>Titre : <input type="text" name="title" required></label><br>
+    <label>Auteur : <input type="text" name="author" required></label><br>
+    <button type="submit">Créer</button>
+</form>
+{% endblock %}

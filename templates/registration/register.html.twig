@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Inscription{% endblock %}
+
+{% block body %}
+<h1>Créer un compte</h1>
+<form method="post">
+    <label>Email : <input type="email" name="email" required></label><br>
+    <label>Mot de passe : <input type="password" name="password" required></label><br>
+    <button type="submit">S’inscrire</button>
+</form>
+{% endblock %}
